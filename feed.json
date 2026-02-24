@@ -1,0 +1,27 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "Hannah Bramsden",
+    "description": "",
+    "home_page_url": "https://hannahbramsden.github.io/website",
+    "feed_url": "https://hannahbramsden.github.io/website/feed.json",
+    "user_comment": "",
+    "author": {
+        "name": "Hannah Bramsden"
+    },
+    "items": [
+        {
+            "id": "https://hannahbramsden.github.io/website/hannah-bramsden-journalist/index.html",
+            "url": "https://hannahbramsden.github.io/website/hannah-bramsden-journalist/index.html",
+            "title": "Hannah Bramsden Journalist",
+            "summary": "I am an MA Broadcast Journalism student with a strong interest in UK and North American current affairs and entertainment journalism. Experienced in producing TV, radio and digital content, with training in Premiere Pro, Audition, Rundown and Burli. I am highly motivated to develop a&hellip;",
+            "content_html": "<p> </p>\n<figure class=\"post__image\"><img loading=\"lazy\"  src=\"https://hannahbramsden.github.io/website/media/posts/1/IMG_6902.jpeg\" alt=\"\" width=\"558\" height=\"419\" sizes=\"(max-width: 1920px) 100vw, 1920px\" srcset=\"https://hannahbramsden.github.io/website/media/posts/1/responsive/IMG_6902-xs.jpeg 640w ,https://hannahbramsden.github.io/website/media/posts/1/responsive/IMG_6902-sm.jpeg 768w ,https://hannahbramsden.github.io/website/media/posts/1/responsive/IMG_6902-md.jpeg 1024w ,https://hannahbramsden.github.io/website/media/posts/1/responsive/IMG_6902-lg.jpeg 1366w ,https://hannahbramsden.github.io/website/media/posts/1/responsive/IMG_6902-xl.jpeg 1600w ,https://hannahbramsden.github.io/website/media/posts/1/responsive/IMG_6902-2xl.jpeg 1920w\"></figure>\n<p><span class=\"a_GcMg font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">I am an MA Broadcast Journalism student with a strong interest in UK and North American current affairs and entertainment journalism. Experienced in producing TV, radio and digital content, with training in Premiere Pro, Audition, Rundown and Burli. I am highly motivated to develop a career in broadcast journalism.</span></p>",
+            "author": {
+                "name": "Hannah Bramsden"
+            },
+            "tags": [
+            ],
+            "date_published": "2026-02-24T20:32:50+00:00",
+            "date_modified": "2026-02-24T20:32:50+00:00"
+        }
+    ]
+}

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="https://hannahbramsden.github.io/website/sitemap.xsl"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<url>
+<loc>https://hannahbramsden.github.io/website/</loc>
+</url>
+<url>
+<loc>https://hannahbramsden.github.io/website/digital/</loc>
+<lastmod>2026-02-24T20:33:42+00:00</lastmod>
+</url>
+<url>
+<loc>https://hannahbramsden.github.io/website/hannah-bramsden/</loc>
+<lastmod>2026-02-24T20:33:19+00:00</lastmod>
+</url>
+<url>
+<loc>https://hannahbramsden.github.io/website/hannah-bramsden-journalist/</loc>
+<lastmod>2026-02-24T20:32:50+00:00</lastmod>
+<image:image>
+<image:loc>https://hannahbramsden.github.io/website/media/posts/1/IMG_6902.jpeg</image:loc>
+<image:title><![CDATA[]]></image:title>
+</image:image>
+</url>
+<url>
+<loc>https://hannahbramsden.github.io/website/radio/</loc>
+<lastmod>2026-02-24T20:33:46+00:00</lastmod>
+</url>
+<url>
+<loc>https://hannahbramsden.github.io/website/tv/</loc>
+<lastmod>2026-02-24T20:33:38+00:00</lastmod>
+</url>
+</urlset>
